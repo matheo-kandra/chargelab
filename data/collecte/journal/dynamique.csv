@@ -9400,3 +9400,4 @@ capture_utc,resultat,source,octets,sha256,lignes_flux,pdc_distincts,doublons_res
 2026-12-18T03:07:00+00:00,echec,github,,,,,,,,,,,,45.8,HTTPError: HTTP Error 500: Internal Server Error
 2026-12-18T03:22:00+00:00,ok,github,10377488,d60d407f3a493e2f8cc9e1695fdb52d2a1756e4bfb0ea4f2c0ca2c99c607a918,141422,125071,16351,947,photo 2026-12-18 + 11 fichiers de changements,903,44,15,,6.4,
 2026-12-18T03:37:00+00:00,ok,github,10377456,5d4ea24dd8a7d724a27b33445297c5e42eccbb3b1dc41c334b1a76a2808f733e,141422,125071,16351,962,photo 2026-12-18 + 12 fichiers de changements,635,44,15,,27.4,
+2026-12-18T03:52:00+00:00,ok,github,10377207,0cfb48018702193f56bcbce80cb209319f78d183b4cc18a74daade097887c8e4,141422,125071,16351,844,photo 2026-12-18 + 13 fichiers de changements,1008,44,15,,5.1,
